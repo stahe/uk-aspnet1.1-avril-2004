@@ -1,0 +1,1216 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Веб-розробка з використанням ASP.NET 1.1">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/uk-aspnet1.1-avril-2004/vstup-do-veb-rozrobki--aspnet.html">
+      
+      
+        <link rel="prev" href="osnovi.html">
+      
+      
+        <link rel="next" href="osnovi-rozrobki-aspnet.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>3. Вступ до веб-розробки ASP.NET - Веб-розробка з використанням ASP.NET 1.1</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Веб-розробка з використанням ASP.NET 1.1";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-aspnet" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Веб-розробка з використанням ASP.NET 1.1" class="md-header__button md-logo" aria-label="Веб-розробка з використанням ASP.NET 1.1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-розробка з використанням ASP.NET 1.1
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. Вступ до веб-розробки  ASP.NET
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Перейти в темний режим"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Перейти в темний режим" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Перейти в світлий режим"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Перейти в світлий режим" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/uk-aspnet1.1-avril-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Веб-розробка з використанням ASP.NET 1.1" class="md-nav__button md-logo" aria-label="Веб-розробка з використанням ASP.NET 1.1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-розробка з використанням ASP.NET 1.1
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/uk-aspnet1.1-avril-2004" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ласкаво просимо
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="vstup.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Вступ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="osnovi.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Основи
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Вступ до веб-розробки  ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="vstup-do-veb-rozrobki--aspnet.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Вступ до веб-розробки  ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Introduction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Інструменти
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Перші приклади
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3.3. Перші приклади">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#331-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.1. Базовий приклад — варіант 1
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#332-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.2. Базовий приклад — варіант 2
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#333-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.3. Базовий приклад — варіант 3
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#334-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.4. Базовий приклад — варіант 4
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#335-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.5. Базовий приклад — варіант 5
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#336-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.6. Базовий приклад — варіант 6
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#337" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.7. Висновок
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="osnovi-rozrobki-aspnet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Основи розробки ASP.NET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="upravlinnia-koristuvatskim-interfeisom.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Управління користувацьким інтерфейсом
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="prikladi.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Приклади
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="serverni-komponenti-asp----1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Серверні компоненти ASP — 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="serverni-komponenti-asp----2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Серверні компоненти ASP — 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="serverni-komponenti-asp----3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Серверні компоненти ASP — 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dodatki----instrumenti-veb-rozrobki.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Додатки — Інструменти веб-розробки
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="toc69180137" name="toc69180137" class="odt-bookmark-anchor"></span>
+<span id="toc69179879" name="toc69179879" class="odt-bookmark-anchor"></span>
+<span id="toc57014748" name="toc57014748" class="odt-bookmark-anchor"></span></p>
+<h1 id="3-aspnet">3. <span style="color: #365f91">Вступ до веб-розробки  ASP.NET</span></h1>
+<p><span id="toc69180138" name="toc69180138" class="odt-bookmark-anchor"></span>
+<span id="toc69179880" name="toc69179880" class="odt-bookmark-anchor"></span></p>
+<h2 id="31-introduction">3.1. <span style="color: #4f81bd">Introduction</span></h2>
+<p>У попередньому розділі було представлено принципи веб-розробки, які не залежать від використовуваної мови програмування. Наразі на ринку веб-розробки домінують три технології:</p>
+<ul>
+  <li>J2EE — це платформа розробки на Java. У поєднанні з технологією Struts, встановленою на різних серверах додатків, платформа J2EE використовується переважно у великих проєктах. Завдяки використаній мові — Java — додаток J2EE може працювати на основних операційних системах (Windows, Unix, Linux, Mac OS тощо)
+  </li>
+  <li>PHP — це інтерпретована мова, яка також не залежить від операційної системи. На відміну від Java, це не об’єктно-орієнтована мова. Однак у версії PHP5 планується впровадження об’єктної моделі в мову. Завдяки простоті використання PHP широко застосовується в малих та середніх проектах. 
+  </li>
+  <li>ASP.NET — це технологія, що працює лише на комп’ютерах під управлінням Windows із платформою .NET (XP, 2000, 2003, ...). Як мова розробки може використовуватися будь-яка мова, сумісна з .NET, c.a.d. Їх понад десяток, починаючи з мов Microsoft (C#, VB.NET, J#), Delphi від Borland, Perl, Python тощо.
+  </li>
+</ul>
+
+<p>У попередньому розділі наведено короткі приклади для кожної з цих трьох технологій. Цей документ присвячений веб-розробці ASP.NET з використанням мови VB.NET. Ми припускаємо, що ця мова вам відома. Це важливий момент. Тут ми розглядаємо виключно її використання в контексті веб-розробки. Роз’яснимо це детальніше, розглянувши методологію веб-розробки MVC.</p>
+<p>Веб-додаток, що відповідає моделі MVC, матиме таку архітектуру:</p>
+<p><img src="images/1000000000000540000000F4AC812973.png" width="672" height="122" style="width:17.78cm;height:3.228cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000540000000F4AC812973.png" /></p>
+<p>Така архітектура, яка називається трирівневою або трикомпонентною, спрямована на дотримання моделі MVC (Model View Controller):</p>
+<ul>
+  <li>користувацький інтерфейс — це V (представлення)
+  </li>
+  <li>логіка додатка — це C (контролер)
+  </li>
+  <li>джерела даних — це M (модель)
+  </li>
+</ul>
+
+<p><strong>Інтерфейс користувача</strong> часто є веб-браузером, але це може бути також автономний додаток, який через мережу надсилає запити HTTP до веб-сервісу та оформлює результати, які той йому надсилає. <strong>Логіка додатка</strong> складається зі скриптів, що обробляють запити користувача. <strong>Джерелом даних</strong> часто є база даних, але це можуть бути також прості текстові файли, каталог LDAP, віддалений веб-сервіс тощо. Розробнику вигідно зберігати значну незалежність між цими трьома компонентами, щоб у разі зміни одного з них інші два не потребували змін або потребували їх у мінімальному обсязі. </p>
+<ul>
+  <li>Бізнес-логіку додатка слід розміщувати в класах, відокремлених від класу, що керує діалогом «запит-відповідь». Таким чином, наведений вище блок [Logique applicative] може складатися з таких елементів:
+  </li>
+</ul>
+
+<p><img src="images/10000000000007250000032054B6C323.png" width="680" height="298" style="width:17.999cm;height:7.872cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007250000032054B6C323.png" /></p>
+<p>У блоці [Logique Applicative] можна виділити</p>
+<ul>
+  <li>клас-контролер, який є вхідними воротами додатка,
+  </li>
+  <li>блок [Classes métier], що об’єднує класи, необхідні для логіки додатка. Вони є незалежними від клієнта.
+  </li>
+  <li>блок [Classes d&#x27;accès aux données], який об’єднує класи, необхідні для отримання даних, потрібних сервлету, часто це постійні дані (BD, файли, сервіс WEB тощо)
+  </li>
+  <li>блок сторінок ASP, що утворюють представлення додатка. 
+  </li>
+</ul>
+
+<p>У простих випадках логіка додатка часто зводиться до двох класів:</p>
+<ul>
+  <li>клас контролера, що забезпечує взаємодію «клієнт-сервер»: обробка запиту, формування різних відповідей
+  </li>
+  <li>бізнес-клас, який отримує від контролера дані для обробки та надає йому у відповідь результати. Цей бізнес-клас самостійно керує доступом до постійних даних.
+  </li>
+</ul>
+
+<p>Особливість веб-розробки полягає у написанні класу контролера та сторінок інтерфейсу. Бізнес-класи та класи доступу до даних є класичними класами .NET, які можна використовувати як у веб-додатку, так і в додатку для Windows або навіть у консольному додатку. Написання цих класів вимагає глибоких знань об’єктно-орієнтованого програмування. У цьому документі вони будуть написані на VB.NET, тому ми припускаємо, що ця мова вам відома. З огляду на це немає сенсу надмірно зупинятися на коді доступу до даних. Майже у всіх підручниках з ASP.NET один із розділів присвячений ADO.NET. Наведена вище схема показує, що доступ до даних здійснюється за допомогою цілком класичних класів .NET, які не враховують, що використовуються у веб-контексті. Контролер, який є керівником команди веб-додатку, не повинен турбуватися про ADO.NET. Він повинен просто знати, до якого класу звертатися за необхідними даними та як це робити. Ось і все. Включення коду ADO.NET у контролер суперечить концепції MVC, описаній вище, і ми цього не робитимемо.</p>
+<p><span id="toc69180139" name="toc69180139" class="odt-bookmark-anchor"></span>
+<span id="toc69179881" name="toc69179881" class="odt-bookmark-anchor"></span></p>
+<h2 id="32">3.2. <span style="color: #4f81bd">Інструменти</span></h2>
+<p>Цей документ призначений для студентів, тому ми будемо працювати з безкоштовними інструментами, які можна завантажити з Інтернету:</p>
+<ul>
+  <li>платформа .NET (компілятори, документація)
+  </li>
+  <li>середовище розробки WebMatrix, яке включає веб-сервер Cassini
+  </li>
+  <li>різні SGBD (MSDE, MySQL)
+  </li>
+</ul>
+
+<p>Читачеві пропонується ознайомитися з додатком «Веб-інструменти», де вказано, де знайти та як встановити ці різні інструменти. У більшості випадків нам знадобляться лише три інструменти:</p>
+<ul>
+  <li>текстовий редактор для написання веб-додатків;
+  </li>
+  <li>інструмент для розробки VB.NET для написання коду VB, коли його обсяг є значним. Такий тип інструменту зазвичай пропонує допомогу під час введення коду (автозавершення коду), а також виявлення синтаксичних помилок — або під час введення коду, або під час його компіляції.
+  </li>
+  <li>веб-сервер для тестування написаних веб-додатків. У цьому документі ми розглянемо Cassini. Читач, який має сервер IIS, може замінити Cassini на IIS. Обидва вони сумісні з .NET. Однак Cassini обмежений лише відповідями на локальні запити (localhost), тоді як IIS може відповідати на запити з зовнішніх машин.
+  </li>
+</ul>
+
+<p>Відмінним комерційним середовищем для розробки на VB.NET є Visual Studio.NET від Microsoft. Цей дуже багатофункціональний IDE дозволяє керувати всіма видами документів (код VB.NET, документи HTML, XML, таблиці стилів тощо). Під час написання коду він надає цінну допомогу у вигляді автоматичного «доповнення» коду. Однак цей інструмент, який суттєво підвищує продуктивність розробника, має й зворотний бік: він обмежує розробника стандартним режимом розробки, який, хоч і є ефективним, але не завжди є доречним.</p>
+<p>Сервер Cassini можна використовувати поза межами [WebMatrix], і ми часто це робитимемо. Виконуваний файл сервера знаходиться в &lt;WebMatrix&gt;\&lt;версія&gt;\WebServer.exe, де &lt;WebMatrix&gt; — це каталог інсталяції [WebMatrix], а &lt;version&gt; — його номер версії:</p>
+<p><img src="images/10000000000001750000011B3CCCC791.png" width="373" height="283" style="width:9.869cm;height:7.488cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001750000011B3CCCC791.png" /></p>
+<p>Відкриємо вікно командного рядка та перейдемо до папки сервера Cassini:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;dir
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>...
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>29/05/2003  11:00               53 248 WebServer.exe
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>...
+</code></pre></div>
+<p>Запустимо [WebServer.exe] без параметрів:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver
+</code></pre></div>
+<p><img src="images/10000000000001DD000001517C46003F.png" width="477" height="337" style="width:12.621cm;height:8.916cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DD000001517C46003F.png" /></p>
+<p>Наведена вище панель показує, що програма [WebServer/Cassini] підтримує три параметри:</p>
+<ul>
+  <li><b>/port</b>: номер порту веб-сервісу. Може бути будь-яким. За замовчуванням — 80
+  </li>
+  <li><b>/path</b>: фізичний шлях до папки на диску
+  </li>
+  <li><b>/vpath</b>: віртуальна папка, пов’язана з попередньою фізичною папкою.
+  </li>
+</ul>
+
+<p>Ми розмістимо наші приклади в дереві файлів з кореневим каталогом P, що містить папки chap1, chap2, ... для різних розділів цього документа. Цьому фізичному каталогу P ми прив’яжемо віртуальний шлях V. Отже, запустимо Cassini за допомогою такої команди DOS:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>dos&gt; WebServer /port:80 /path:P vpath:V
+</code></pre></div>
+<p>Наприклад, якщо ми хочемо, щоб фізичним коренем сервера була папка [D:\data\devel\aspnet\poly], а її віртуальним коренем — [aspnet], то команда DOS для запуску веб-сервера буде такою: </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>dos&gt; WebServer /port:80 /path:D:\data\devel\aspnet\poly vpath:/aspnet
+</code></pre></div>
+<p>Цю команду можна додати до ярлика. Після запуску Cassini встановлює піктограму на панелі завдань. Двічі клацнувши на ній, можна отримати доступ до панелі «Вимкнути/Увімкнути» сервера:</p>
+<p><img src="images/10000000000001A9000000DE66B70DC8.png" width="425" height="222" style="width:11.245cm;height:5.874cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A9000000DE66B70DC8.png" /></p>
+<p>Панель відображає три параметри, з якими вона була запущена. Вона має дві кнопки ввімкнення/вимкнення, а також посилання для тестування на кореневий каталог її веб-дерева. Ми переходимо за ним. Відкривається браузер і запитується сторінка URL [http://localhost/aspnet]. Ми отримуємо вміст папки, вказаної у полі [Physical Path] вище:</p>
+<p><img src="images/10000000000001AA000000B22296C0D4.png" width="426" height="178" style="width:11.271cm;height:4.71cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001AA000000B22296C0D4.png" /></p>
+<p>У цьому прикладі запит URL відповідає папці, а не веб-документу, тому сервер відобразив вміст цієї папки, а не конкретний веб-документ. Якщо в цій папці є файл із назвою [default.aspx], він буде відображений. Створімо, наприклад, такий файл і розмістимо його в кореневій папці веб-дерева Cassini (тут — d:\data\devel\aspnet\poly):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Page d&#39;entrée<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>    Page d&#39;index...
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">dos</span><span class="o">&gt;</span><span class="nb">dir</span> <span class="n">d</span><span class="p">:</span>\<span class="n">data</span>\<span class="n">devel</span>\<span class="n">aspnet</span>\<span class="n">poly</span>\<span class="n">default</span><span class="o">.</span><span class="n">aspx</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="mi">23</span><span class="o">/</span><span class="mi">03</span><span class="o">/</span><span class="mi">2004</span>  <span class="mi">18</span><span class="p">:</span><span class="mi">21</span>                  <span class="mi">107</span> <span class="n">default</span><span class="o">.</span><span class="n">aspx</span>
+</code></pre></div>
+<p>Тепер завантажимо URL [http://localhost/aspnet] у браузері:</p>
+<p><img src="images/10000000000001930000007E3010A7C6.png" width="403" height="126" style="width:10.663cm;height:3.334cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001930000007E3010A7C6.png" /></p>
+<p>Бачимо, що насправді відобразилися URL та [http://localhost/aspnet/default.aspx]. Далі в цьому документі ми вкажемо, як слід налаштувати Cassini, використовуючи нотацію Cassini(path,vpath), де [path] — це ім’я кореневої папки веб-дерева сервера, а [vpath] — відповідний віртуальний шлях. Нагадаємо, що для сервера Cassini(path,vpath) URL-адреса [http://localhost/vpath/XX] відповідає фізичному шляху [path\XX]. Ми розмістимо всі наші документи у фізичному кореневому каталозі, який назвемо &lt;webroot&gt;. Таким чином, ми зможемо говорити про файл &lt;webroot&gt;\chap2\here1.aspx. Для кожного користувача цей корінь &lt;webroot&gt; буде папкою на його особистому комп’ютері. Наведених нижче знімках екрана видно, що ця папка часто має назву [d:\data\devel\aspnet\poly]. Однак це не завжди так, оскільки тестування проводилося на різних комп’ютерах.</p>
+<p><span id="toc69180140" name="toc69180140" class="odt-bookmark-anchor"></span>
+<span id="toc69179882" name="toc69179882" class="odt-bookmark-anchor"></span></p>
+<h2 id="33">3.3. <span style="color: #4f81bd">Перші приклади</span></h2>
+<p>Ми наведемо прості приклади динамічної веб-сторінки, створеної за допомогою VB.NET. Читачеві пропонується протестувати їх, щоб переконатися, що його середовище розробки налагоджено належним чином. Ми побачимо, що існує кілька способів побудови сторінки ASP.NET. Ми оберемо один із них для подальшої розробки.</p>
+<p><span id="toc69180141" name="toc69180141" class="odt-bookmark-anchor"></span>
+<span id="toc69179883" name="toc69179883" class="odt-bookmark-anchor"></span></p>
+<h3 id="331-1">3.3.1. <span style="color: #4f81bd">Базовий приклад — варіант 1</span></h3>
+<p><strong>Необхідні інструменти</strong>: текстовий редактор, веб-сервер Cassini</p>
+<p>Повернемося до прикладу з попереднього розділу. Створимо такий файл [heure1.aspx]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>  <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>      <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Demo asp.net <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>  <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>  <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>      Il est <span class="err">&lt;</span>% =Date.Now.ToString(&quot;T&quot;) %&gt;
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>  <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Цей код — це код HTML зі спеціальним тегом &lt;% ... %&gt;. Усередині цього тегу можна розмістити код VB.NET. Ось цей код</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Date.Now.ToString(&quot;T&quot;)
+</code></pre></div>
+<p>генерує рядок символів C, що відображає поточний час. Тег &lt;% ... %&gt; замінюється цим рядком символів C. Отже, якщо C — це рядок 18:11:01, рядок HTML, що містить код VB.NET, перетворюється на:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>      Il est 18:11:01
+</code></pre></div>
+<p>Помістимо попередній код у файл [&lt;webroot&gt;\chap2\heure1.aspx]. Запустимо Cassini (&lt;webroot&gt;,/aspnet) і відкриємо у браузері сторінку URL [http://localhost/aspnet/chap2/heure1.aspx]:</p>
+<p><img src="images/10000000000001E70000007A24355C20.png" width="487" height="122" style="width:12.885cm;height:3.228cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E70000007A24355C20.png" /></p>
+<p>Отримавши цей результат, ми переконуємося, що середовище розробки встановлено правильно. Сторінка [heure1.aspx] була скомпільована, оскільки містить код VB.NET. В результаті її компіляції було створено файл DLL, який було збережено в системній папці, а потім виконано сервером Cassini.</p>
+<p><span id="toc69180142" name="toc69180142" class="odt-bookmark-anchor"></span>
+<span id="toc69179884" name="toc69179884" class="odt-bookmark-anchor"></span></p>
+<h3 id="332-2">3.3.2. <span style="color: #4f81bd">Базовий приклад — варіант 2</span></h3>
+<p><strong>Необхідні інструменти</strong>: текстовий редактор, веб-сервер Cassini</p>
+<p>Документ [heure1.aspx] поєднує код HTML та код VB.NET. У такому простому прикладі це не становить проблеми. Якщо доведеться включити більше коду VB.NET, бажано ще більше відокремити код HTML від коду VB. Це можна зробити, об’єднавши код VB у тег &lt;script&gt;:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">     </span><span class="err">&#39;</span><span class="w"> </span><span class="nx">розрахунок</span><span class="w"> </span><span class="nx">даних</span><span class="w"> </span><span class="nx">для</span><span class="w"> </span><span class="nx">відображення</span><span class="w"> </span><span class="nx">за</span><span class="w"> </span><span class="nx">допомогою</span><span class="w"> </span><span class="nx">коду</span><span class="w"> </span><span class="nx">HTML</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="p">...</span>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>....
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a>&#39; відображення обчислених значень у скрипті
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Приклад [heure2.aspx] ілюструє цей метод:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">    </span><span class="nx">Dim</span><span class="w"> </span><span class="nx">maintenant</span><span class="w"> </span><span class="kr">as</span><span class="w"> </span><span class="nb">String</span><span class="o">=</span><span class="nb">Date</span><span class="p">.</span><span class="nx">Now</span><span class="p">.</span><span class="nx">ToString</span><span class="p">(</span><span class="s2">&quot;T&quot;</span><span class="p">)</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Demo asp.net <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a>        Il est
+<a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>        <span class="err">&lt;</span>% =maintenant %&gt;
+<a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Ми розміщуємо документ [heure2.aspx] у дереві [&lt;webroot&gt;\chap2\heure2.aspx] на веб-сервері Cassini (&lt;webroot&gt;,/aspnet) і запитуємо документ за допомогою браузера:</p>
+<p><img src="images/10000000000001F40000007715F0E4DD.png" width="500" height="119" style="width:13.229cm;height:3.149cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F40000007715F0E4DD.png" /></p>
+<p><span id="toc69180143" name="toc69180143" class="odt-bookmark-anchor"></span>
+<span id="toc69179885" name="toc69179885" class="odt-bookmark-anchor"></span></p>
+<h3 id="333-3">3.3.3. <span style="color: #4f81bd">Базовий приклад — варіант 3</span></h3>
+<p><strong>Необхідні інструменти</strong>: текстовий редактор, веб-сервер Cassini</p>
+<p>Ми продовжуємо процес розділення коду VB та коду HTML, розміщуючи їх у двох окремих файлах. Код HTML буде міститися у файлі [heure3.aspx], а код VB — у файлі [heure3.aspx.vb]. Вміст файлу [heure3.aspx] буде таким:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-html">
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;%@ Page Language=&quot;vb&quot; src=&quot;heure3.aspx.vb&quot; Inherits=&quot;heure3&quot; %&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;html&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;head&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;title&gt;Demo asp.net&lt;/title&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;/head&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;body&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Il est</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;% =maintenant %&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;/body&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;/html&gt;<span style="color:#0000ff"></span></span></span>
+</code></pre></div>
+
+<p>Є дві принципові відмінності:</p>
+<ul>
+  <li>директива [Page] з поки що невідомими атрибутами
+  </li>
+  <li>використання змінної [maintenant] у коді HTML, хоча вона ніде не ініціалізована
+  </li>
+</ul>
+
+<p>Директива [Page] тут слугує для вказівки, що код VB, який ініціалізує сторінку, знаходиться в іншому файлі. Саме атрибут [src] вказує на цей файл. Ми побачимо, що код VB належить класу з назвою [heure3]. Непомітно для розробника файл .aspx перетворюється на клас, що походить від базового класу з назвою [Page]. У даному випадку наш документ HTML повинен походити від класу, який визначає та обчислює дані, що мають відображатися. У даному випадку це клас [heure3], визначений у файлі [heure3.aspx.vb]. Також необхідно вказати цей зв’язок «батько-дочір» між документами VB, [heure3.aspx.vb] та документами HTML, [heure3.aspx]. Цей зв’язок визначається атрибутом [inherits]. Він повинен вказувати ім’я класу, визначеного у файлі, на який вказує атрибут [src].</p>
+<p>Тепер розглянемо код VB на сторінці:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="n">Public</span><span class="w"> </span><span class="n">Class</span><span class="w"> </span><span class="n">heure3</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">    </span><span class="n">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">UI</span><span class="p">.</span><span class="n">Page</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">     </span><span class="err">&#39;</span><span class="w"> </span><span class="n">дані</span><span class="w"> </span><span class="n">веб</span><span class="o">-</span><span class="n">сторінки</span><span class="p">,</span><span class="w"> </span><span class="n">що</span><span class="w"> </span><span class="n">мають</span><span class="w"> </span><span class="n">відображатися</span>
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="w">    </span><span class="n">Protected</span><span class="w"> </span><span class="n">maintenant</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">String</span>
+<a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>
+<a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="w">    </span><span class="n">Private</span><span class="w"> </span><span class="n">Sub</span><span class="w"> </span><span class="nf">Page_Load</span><span class="p">(</span><span class="n">ByVal</span><span class="w"> </span><span class="n">sender</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Object</span><span class="p">,</span><span class="w"> </span><span class="n">ByVal</span><span class="w"> </span><span class="n">e</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">EventArgs</span><span class="p">)</span><span class="w"> </span><span class="n">Handles</span><span class="w"> </span><span class="n">MyBase</span><span class="p">.</span><span class="n">Load</span>
+<a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="w">         </span><span class="err">&#39;</span><span class="n">обчислення</span><span class="w"> </span><span class="n">даних</span><span class="w"> </span><span class="n">веб</span><span class="o">-</span><span class="n">сторінки</span>
+<a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a><span class="w">        </span><span class="n">maintenant</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Date</span><span class="p">.</span><span class="n">Now</span><span class="p">.</span><span class="n">ToString</span><span class="p">(</span><span class="s">&quot;T&quot;</span><span class="p">)</span>
+<a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="w">    </span><span class="n">End</span><span class="w"> </span><span class="n">Sub</span>
+<a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a><span class="n">End</span><span class="w"> </span><span class="n">Class</span>
+</code></pre></div>
+<p>Слід звернути увагу на наступні моменти:</p>
+<ul>
+  <li>код VB визначає клас [heure3], похідний від класу [System.Web.UI.Page]. Це завжди так, оскільки веб-сторінка завжди має походити від [System.Web.UI.Page].
+  </li>
+  <li>клас оголошує захищений (protected) атрибут [maintenant]. Відомо, що захищений атрибут доступний безпосередньо у похідних класах. Саме це дозволяє документу HTML [heure3.aspx] отримати доступ до значення даних [maintenant] у своєму коді.
+  </li>
+  <li>Ініціалізація атрибута [maintenant] відбувається в процедурі [Page_Load]. Пізніше ми побачимо, що об’єкт типу [Page] отримує від веб-сервера повідомлення про певну кількість подій. Подія [Load] відбувається, коли об’єкт [Page] та його компоненти були створені. Обробник цієї події визначається директивою [Handles MyBase.Load]
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="w">    </span><span class="n">Private</span><span class="w"> </span><span class="n">Sub</span><span class="w"> </span><span class="nf">XX</span><span class="p">(</span><span class="n">ByVal</span><span class="w"> </span><span class="n">sender</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Object</span><span class="p">,</span><span class="w"> </span><span class="n">ByVal</span><span class="w"> </span><span class="n">e</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">EventArgs</span><span class="p">)</span><span class="w"> </span><span class="n">Handles</span><span class="w"> </span><span class="n">MyBase</span><span class="p">.</span><span class="n">Load</span>
+</code></pre></div>
+<ul>
+  <li>назва обробника події [XX] може бути будь-якою. Однак його сигнатура повинна відповідати наведеній вище. Наразі ми не будемо її пояснювати. 
+  </li>
+  <li>Часто використовують обробник події [Page.Load] для обчислення значень динамічних даних, які має відображати веб-сторінка.
+  </li>
+</ul>
+
+<p>Документи [heure3.spx] та [heure3.aspx.vb] розміщуються в [&lt;webroot&gt;\chap2]. Потім за допомогою браузера надсилається запит на URL та [http://localhost/aspnet/chap2/heure3.aspx] до веб-сервера (&lt;webroot&gt;,/aspnet):</p>
+<p><img src="images/10000000000001F100000082B4F70899.png" width="497" height="130" style="width:13.15cm;height:3.44cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F100000082B4F70899.png" /></p>
+<p><span id="toc69180144" name="toc69180144" class="odt-bookmark-anchor"></span>
+<span id="toc69179886" name="toc69179886" class="odt-bookmark-anchor"></span></p>
+<h3 id="334-4">3.3.4. <span style="color: #4f81bd">Базовий приклад — варіант 4</span></h3>
+<p><strong>Необхідні інструменти</strong>: текстовий редактор, веб-сервер Cassini</p>
+<p>Ми використовуємо той самий приклад, що й раніше, але знову об’єднуємо весь код в один файл [heure4.aspx]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">     </span><span class="s1">&#39; дані веб-сторінки, які потрібно відобразити</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="s1">    Private maintenant As String</span>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="s1">     &#39;</span><span class="w"> </span><span class="nx">evt</span><span class="w"> </span><span class="nx">page_load</span>
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="w">    </span><span class="nx">Private</span><span class="w"> </span><span class="nx">Sub</span><span class="w"> </span><span class="nx">Page_Load</span><span class="p">(</span><span class="nx">ByVal</span><span class="w"> </span><span class="nx">sender</span><span class="w"> </span><span class="nx">As</span><span class="w"> </span><span class="nx">System</span><span class="p">.</span><span class="nb">Object</span><span class="p">,</span><span class="w"> </span><span class="nx">ByVal</span><span class="w"> </span><span class="nx">e</span><span class="w"> </span><span class="nx">As</span><span class="w"> </span><span class="nx">System</span><span class="p">.</span><span class="nx">EventArgs</span><span class="p">)</span><span class="w"> </span><span class="nx">Handles</span><span class="w"> </span><span class="nx">MyBase</span><span class="p">.</span><span class="nx">Load</span>
+<a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="w">         </span><span class="err">&#39;—</span><span class="w"> </span><span class="nx">обчислюються</span><span class="w"> </span><span class="nx">дані</span><span class="w"> </span><span class="nx">веб</span><span class="o">-</span><span class="nx">сторінки</span>
+<a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="w">        </span><span class="nx">maintenant</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">Date</span><span class="p">.</span><span class="nx">Now</span><span class="p">.</span><span class="nx">ToString</span><span class="p">(</span><span class="s2">&quot;T&quot;</span><span class="p">)</span>
+<a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="w">    </span><span class="nx">End</span><span class="w"> </span><span class="nx">Sub</span>
+<a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a>
+<a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a>        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Demo asp.net<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a>    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-13-16" name="__codelineno-13-16" href="#__codelineno-13-16"></a>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-13-17" name="__codelineno-13-17" href="#__codelineno-13-17"></a>        Il est
+<a id="__codelineno-13-18" name="__codelineno-13-18" href="#__codelineno-13-18"></a>        <span class="err">&lt;</span>% =maintenant %&gt;
+<a id="__codelineno-13-19" name="__codelineno-13-19" href="#__codelineno-13-19"></a>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-13-20" name="__codelineno-13-20" href="#__codelineno-13-20"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Ми бачимо ту саму послідовність, що й у прикладі 2:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="p">....</span><span class="w"> </span><span class="nx">code</span><span class="w"> </span><span class="nx">VB</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>
+<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>... code HTML
+<a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Цього разу код VB було структуровано у вигляді процедур. Тут знову зустрічається процедура [Page_Load] з попереднього прикладу. Тут ми хочемо показати, що сама по собі сторінка .aspx (не пов’язана з кодом VB в окремому файлі) неявним чином перетворюється на клас, похідний від [Page]. Отже, можна використовувати атрибути, методи та події цього класу. Саме це робиться тут, де використовується подія [Load] цього класу.</p>
+<p>Метод тестування ідентичний попереднім:</p>
+<p><img src="images/10000000000001F40000007B43B53408.png" width="500" height="123" style="width:13.229cm;height:3.254cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F40000007B43B53408.png" /></p>
+<p><span id="toc69180145" name="toc69180145" class="odt-bookmark-anchor"></span>
+<span id="toc69179887" name="toc69179887" class="odt-bookmark-anchor"></span></p>
+<h3 id="335-5">3.3.5. <span style="color: #4f81bd">Базовий приклад — варіант 5</span></h3>
+<p><strong>Необхідні інструменти</strong>: текстовий редактор, веб-сервер Cassini</p>
+<p>Як і в прикладі 3, код VB та код HTML розміщуються у двох окремих файлах. Код VB розміщується у файлі [heure5.aspx.vb]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="n">Public</span><span class="w"> </span><span class="n">Class</span><span class="w"> </span><span class="n">heure5</span>
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="w">    </span><span class="n">Inherits</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Web</span><span class="p">.</span><span class="n">UI</span><span class="p">.</span><span class="n">Page</span>
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>
+<a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="w">     </span><span class="err">&#39;</span><span class="w"> </span><span class="n">дані</span><span class="w"> </span><span class="n">веб</span><span class="o">-</span><span class="n">сторінки</span><span class="p">,</span><span class="w"> </span><span class="n">які</span><span class="w"> </span><span class="n">потрібно</span><span class="w"> </span><span class="n">відобразити</span>
+<a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="w">    </span><span class="n">Protected</span><span class="w"> </span><span class="n">maintenant</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">String</span>
+<a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>
+<a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="w">    </span><span class="n">Private</span><span class="w"> </span><span class="n">Sub</span><span class="w"> </span><span class="nf">Page_Load</span><span class="p">(</span><span class="n">ByVal</span><span class="w"> </span><span class="n">sender</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Object</span><span class="p">,</span><span class="w"> </span><span class="n">ByVal</span><span class="w"> </span><span class="n">e</span><span class="w"> </span><span class="n">As</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">EventArgs</span><span class="p">)</span><span class="w"> </span><span class="n">Handles</span><span class="w"> </span><span class="n">MyBase</span><span class="p">.</span><span class="n">Load</span>
+<a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="w">         </span><span class="err">&#39;</span><span class="n">обчислюються</span><span class="w"> </span><span class="n">дані</span><span class="w"> </span><span class="n">веб</span><span class="o">-</span><span class="n">сторінки</span>
+<a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a><span class="w">        </span><span class="n">maintenant</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Date</span><span class="p">.</span><span class="n">Now</span><span class="p">.</span><span class="n">ToString</span><span class="p">(</span><span class="s">&quot;T&quot;</span><span class="p">)</span>
+<a id="__codelineno-15-10" name="__codelineno-15-10" href="#__codelineno-15-10"></a><span class="w">    </span><span class="n">End</span><span class="w"> </span><span class="n">Sub</span>
+<a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a><span class="n">End</span><span class="w"> </span><span class="n">Class</span>
+</code></pre></div>
+<p>Код HTML розміщений у [heure5.aspx]:</p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-html">
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;%@ Page Inherits=&quot;heure5&quot; %&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;html&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;head&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;title&gt;Demo asp.net&lt;/title&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;/head&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;body&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        Il est</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &lt;% =maintenant %&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    &lt;/body&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;/html&gt;<span style="color:#0000ff"></span></span></span>
+</code></pre></div>
+
+<p>Цього разу директива [Page] більше не вказує на зв’язок між кодом HTML та кодом VB. Веб-сервер більше не має можливості знайти код VB для його компіляції (відсутність атрибута src). Цю компіляцію ми маємо виконати самостійно. Отже, у вікні командного рядка ми компілюємо класи VB та [heure5.aspx.vb]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>dos&gt;dir
+<a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>23/03/2004  18:34                  133 heure1.aspx
+<a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>24/03/2004  09:47                  232 heure2.aspx
+<a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a>24/03/2004  10:16                  183 heure3.aspx
+<a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a>24/03/2004  10:16                  332 heure3.aspx.vb
+<a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>24/03/2004  14:31                  440 heure4.aspx
+<a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a>24/03/2004  14:45                  332 heure5.aspx.vb
+<a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a>24/03/2004  14:56                  148 heure5.aspx
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>dos&gt;vbc /r:system.dll /r:system.web.dll /t:library /out:heure5.dll heure5.aspx.vb
+<a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>Compilateur Microsoft (R) Visual Basic .NET version 7.10.3052.4
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>dos&gt;dir heure5.dll
+<a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>24/03/2004  14:51                3 072 heure5.dll
+</code></pre></div>
+<p>Вищезазначений виконуваний файл компілятора [vbc.exe] містився у файлі PATH на комп’ютері з ОС DOS. Якби це не було так, довелося б вказати повний шлях до файлу [vbc.exe], який знаходиться в дереві папок, де було встановлено SDK.NET. Класи, похідні від [Page], потребують ресурсів, що містяться у файлах DLL та [system.dll, system.web.dll], тому на них посилаються за допомогою опції /r компілятора. Опція /t:library вказує, що потрібно створити файл DLL. Опція /out вказує ім’я файлу, що створюється, у даному випадку — [heure5.dll]. Цей файл містить клас [heure5], який потрібен веб-документу [heure5.aspx]. Однак веб-сервер шукає необхідні йому файли DLL у чітко визначених місцях. Одним із таких місць є папка [bin], розташована в корені його дерева каталогів. Цей корінь ми назвали &lt;webroot&gt;. Для сервера IIS це зазвичай &lt;диск&gt;:\inetpub\wwwroot, де &lt;диск&gt; — це диск (C, D, ...) диск, на якому встановлено IIS. Для сервера Cassini цей корінь відповідає параметру /path, з яким ви його запустили. Нагадаємо, що це значення можна отримати, двічі клацнувши на піктограмі сервера на панелі завдань:</p>
+<p><img src="images/10000000000001A9000000DC78182022.png" width="425" height="220" style="width:11.245cm;height:5.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A9000000DC78182022.png" /></p>
+<p>&lt;webroot&gt; відповідає атрибуту [Physical Path], зазначеному вище. Отже, ми створюємо папку &lt;webroot&gt;\bin і розміщуємо в ній файл [heure5.dll]:</p>
+<p><img src="images/100000000000012D0000004E1C588EAC.png" width="301" height="78" style="width:7.964cm;height:2.064cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012D0000004E1C588EAC.png" /></p>
+<p>Ми готові. Надсилаємо запит на URL [http://localhost/aspnet/chap2/heure5.aspx] до сервера Cassini (&lt;webroot&gt;,/aspnet):</p>
+<p><img src="images/10000000000001EB0000007E32B2E5BB.png" width="491" height="126" style="width:12.991cm;height:3.334cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EB0000007E32B2E5BB.png" /></p>
+<p><span id="toc69180146" name="toc69180146" class="odt-bookmark-anchor"></span>
+<span id="toc69179888" name="toc69179888" class="odt-bookmark-anchor"></span></p>
+<h3 id="336-6">3.3.6. <span style="color: #4f81bd">Базовий приклад — варіант 6</span></h3>
+<p><strong>Необхідні інструменти</strong>: текстовий редактор, веб-сервер Cassini</p>
+<p>До цього моменту ми показали, що динамічний веб-додаток складається з двох компонентів:</p>
+<ol>
+  <li>код VB для обчислення динамічних частин сторінки
+  </li>
+  <li>код HTML, який іноді містить код VB для відображення цих значень на сторінці. Ця частина представляє відповідь, яка надсилається веб-клієнту.
+  </li>
+</ol>
+
+<p>Компонент 1 називається <strong>контролером</strong> сторінки, а частина 2 — компонентом <strong>представлення</strong>. Компонент <strong>представлення</strong> повинен містити якомога менше коду VB, а краще взагалі не містити коду VB. Ми побачимо, що це можливо. Тут ми наводимо приклад, у якому є лише контролер, а компонента представлення відсутня. Саме контролер самостійно генерує відповідь для клієнта без допомоги компоненти представлення.</p>
+<p>Код представлення виглядає так:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a> &lt;%@ Page src=&quot;heure6.aspx.vb&quot; Language=&quot;vb&quot; AutoEventWireup=&quot;false&quot; Inherits=&quot;heure6&quot; %&gt;
+</code></pre></div>
+<p>Бачимо, що в ньому більше немає жодного коду HTML. Відповідь формується безпосередньо в контролері:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>Public Class heure6
+<a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>    Inherits System.Web.UI.Page
+<a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>
+<a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>    Private Sub Page_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
+<a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>         &#39; формується відповідь
+<a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>        Dim HTML As String
+<a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>        HTML = &quot;<span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;&lt;</span><span class="nt">head</span><span class="p">&gt;&lt;</span><span class="nt">title</span><span class="p">&gt;</span>heure6<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;&lt;/</span><span class="nt">head</span><span class="p">&gt;&lt;</span><span class="nt">body</span><span class="p">&gt;</span>Il est &quot;
+<a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a>        HTML += Date.Now.ToString(&quot;T&quot;)
+<a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a>        HTML += &quot;<span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>&quot;
+<a id="__codelineno-20-10" name="__codelineno-20-10" href="#__codelineno-20-10"></a>         &#39; відправляється
+<a id="__codelineno-20-11" name="__codelineno-20-11" href="#__codelineno-20-11"></a>        Response.Write(HTML)
+<a id="__codelineno-20-12" name="__codelineno-20-12" href="#__codelineno-20-12"></a>    End Sub
+<a id="__codelineno-20-13" name="__codelineno-20-13" href="#__codelineno-20-13"></a>End Class
+</code></pre></div>
+<p>Контролер формує тут всю відповідь, а не лише її динамічні частини. Крім того, він її надсилає. Це здійснюється за допомогою властивості [Response] типу [HttpResponse] класу [Page]. Це об’єкт, який представляє відповідь, надану сервером клієнту. Клас [HttpResponse] має метод [Write] для запису в потік HTML, який буде надіслано клієнту. Тут ми поміщаємо весь потік HTML, який потрібно надіслати, у змінну [HTML] і надсилаємо її клієнту через [Response.Write(HTML)].</p>
+<p>Ми запитуємо URL-адресу [http://localhost/aspnet/chap2/heure6.aspx] у сервера Cassini (&lt;webroot&gt;,/aspnet):</p>
+<p><img src="images/100000000000022B000000A4C9F8B55B.png" width="555" height="164" style="width:14.684cm;height:4.339cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022B000000A4C9F8B55B.png" /></p>
+<p><span id="toc69180147" name="toc69180147" class="odt-bookmark-anchor"></span>
+<span id="toc69179889" name="toc69179889" class="odt-bookmark-anchor"></span></p>
+<h3 id="337">3.3.7. <span style="color: #4f81bd">Висновок</span></h3>
+<p>Надалі ми будемо використовувати метод 3, який розміщує код VB та код HTML динамічного веб-документа у двох окремих файлах. Перевага цього методу полягає в тому, що він розділяє веб-сторінку на дві складові:</p>
+<ol>
+  <li>компонент<b>-контролер</b>, що складається виключно з коду VB для обчислення динамічних частин сторінки
+  </li>
+  <li>компонент <b>представлення</b>, який є відповіддю, що надсилається клієнту. Він складається з коду HTML, який іноді включає код VB для відображення динамічних значень. Ми завжди прагнемо мати мінімум коду VB у частині презентації, а ідеально — взагалі його не мати.
+  </li>
+</ol>
+
+<p>Як показано в методі 5, контролер можна компілювати незалежно від веб-додатка. Це дає змогу зосередитися виключно на коді та отримувати список усіх помилок під час кожної компіляції. Після компіляції контролера веб-додаток можна тестувати. Без попередньої компіляції її виконає веб-сервер, і тоді помилки будуть повідомлятися по черзі. Це може здатися обтяжливим.</p>
+<p>Для наведених нижче прикладів достатньо таких інструментів:</p>
+<ul>
+  <li>текстовий редактор для створення документів HTML та VB додатка, якщо вони прості
+  </li>
+  <li>інструмент розробки .NET для створення класів VB.NET, щоб скористатися допомогою, яку надає такий інструмент під час написання коду. Прикладом такого інструменту є, наприклад, <b>CSharpDevelop </b>(http://www.icsharpcode.net). Приклад використання наведено в додатку [Les outils du développement web].
+  </li>
+  <li>інструмент <b>WebMatrix </b>для створення сторінок інтерфейсу додатка (див. додаток [Les outils du développement web]).
+  </li>
+  <li>сервер <b>Cassini</b>
+  </li>
+</ul>
+
+<p>Усі ці інструменти є безкоштовними.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Цей навчальний курс, написаний <strong>Сержем Тахе</strong>, надається громадськості на умовах
+        <em>ліцензії Creative Commons «Вказання авторства — Без комерційного використання —
+        Поділитися на тих самих умовах 3.0 без змін</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
